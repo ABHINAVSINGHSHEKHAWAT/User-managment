@@ -1,0 +1,10 @@
+{
+  "name": "team-task-manager-fullstack",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm --prefix server install && npm --prefix client install && npm --prefix client run build",
+    "start": "npm --prefix server start"
+  }
+}
